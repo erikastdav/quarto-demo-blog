@@ -5,13 +5,12 @@ project:
 website:
   description: "A blog built with Quarto"
   title: "quarto-demo-blog"
+  site-url: "https://example.com"
   navbar:
     right:
       - about.qmd
       - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+        href: https://github.com/erikastdav
 format:
   html:
     theme:
